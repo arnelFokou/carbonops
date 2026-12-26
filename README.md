@@ -66,8 +66,8 @@ Elles définissent chaque indicateur **une seule fois**, avec son nom, sa formul
 
 | Metric view | Ce qu'elle apporte à l'agent |
 |---|---|
-| [`emissions_metrics`](metric_views/Emissions%20metric%20Views.ipynb) | Émissions totales, Scope 1, Scope 2, électricité consommée et nombre d'usines |
-| [`carbon_intensity_metrics`](metric_views/carbon_intensity_mv.ipynb) | Intensité carbone (kg CO₂e par unité produite), émissions totales et production. L'intensité est calculée sur les totaux, et non comme une moyenne des valeurs mensuelles |
+| [`emissions_metrics`](metric_views/Emissions%20metric%20View.ipynb) | Émissions totales, Scope 1, Scope 2, électricité consommée et nombre d'usines |
+| [`carbon_intensity_metrics`](metric_views/carbon%20intensity%20metric%20view.ipynb) | Intensité carbone (kg CO₂e par unité produite), émissions totales et production. L'intensité est calculée sur les totaux, et non comme une moyenne des valeurs mensuelles |
 
 *Exemples : « Quelles sont les émissions Scope 2 par État en 2025 ? », « Quelle usine émet le plus de CO₂e par unité produite ? »*
 
